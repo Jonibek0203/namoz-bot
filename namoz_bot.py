@@ -18,7 +18,7 @@ import time
 import threading
 from datetime import datetime, date
 
-BOT_TOKEN = "YOUR_BOT_TOKEN_HERE"  # <-- shu yerga o'z tokeningizni yozing
+BOT_TOKEN = "8760046747:AAF9XnK8D1dYn7J1y3k6NFhNHd1CgCaO-pM"  # <-- shu yerga o'z tokeningizni yozing
 
 bot = telebot.TeleBot(BOT_TOKEN)
 
